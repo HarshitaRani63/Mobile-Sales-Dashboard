@@ -61,4 +61,5 @@ The dashboard helps in understanding trends, patterns, and performance metrics i
 
 ## Screenshots / Demos
 - Show what the dashboard looks like. https://github.com/HarshitaRani63/Mobile-Sales-Dashboard/blob/main/Mobile%20Sales%20Dashboard.jpeg
-- Example: https://github.com/HarshitaRani63/Mobile-Sales-Dashboard/blob/main/Mobile%20Sales%20Dashboard.jpeg
+- Example: <img width="1332" height="755" alt="image" src="https://github.com/user-attachments/assets/cade020c-e650-4e35-91e6-5bbe4c38de25" />
+
